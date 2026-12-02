@@ -11,13 +11,12 @@ int main() {
         if(c != 0 && c != 10) 
             c = translate(c);
         else continue;
-        if(c > pos) sum += c - pos; // pos = 2 c = 3 dis = 1
-        if(c == pos) sum += 6;      // pos = 3 c = 3 dis = 6
+        if(c > pos) sum += c - pos;         // pos = 2 c = 3 dis = 1
+        if(c == pos) sum += 6;              // pos = 3 c = 3 dis = 6
         if(c < pos) sum += v - pos + c + 1; // pos = 4 c = 3 dis = 5
-        /* printf("%d ", c); */
         
     }
-    printf("\n%d ", sum);
+    printf("\n%d\n", sum);
 }
 int translate(int c) {
         switch(c) {
